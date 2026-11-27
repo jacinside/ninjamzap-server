@@ -69,6 +69,6 @@ primary_region = 'dfw'
   # Bumped from 256mb to 1024mb to comfortably host three ninjamsrv
   # instances (2049 public, 2050 public, 2090 invite-only private)
   # under worst-case load (7 users × 3 servers + video relay).
-  memory = '1024mb'
+  memory = '512mb'
   cpu_kind = 'shared'
   cpus = 1
